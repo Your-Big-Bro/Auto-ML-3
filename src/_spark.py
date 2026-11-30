@@ -5,7 +5,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import _env  # noqa: E402,F401  — настраивает JAVA_HOME, SPARK_HOME, TMP
+import _env  # noqa: E402,F401  - настраивает JAVA_HOME, SPARK_HOME, TMP
 
 
 def get_spark(app_name: str = "automation-mo", master: str = "local[*]",

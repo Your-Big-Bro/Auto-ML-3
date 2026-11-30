@@ -2,11 +2,11 @@
     Демонстрация работы проекта: запуск и остановка всего пайплайна.
 
     Использование:
-        .\demo.ps1 -Action status   — что сейчас запущено и что посчитано
-        .\demo.ps1 -Action start    — весь пайплайн (этапы 0-4), ~7 минут
-        .\demo.ps1 -Action start -Mode quick  — только модель и графики, ~2 минуты
-        .\demo.ps1 -Action stop     — остановить Spark и очистить временные файлы
-        .\demo.ps1 -Action clean    — удалить результаты расчётов (для показа «с нуля»)
+        .\demo.ps1 -Action status   - что сейчас запущено и что посчитано
+        .\demo.ps1 -Action start    - весь пайплайн (этапы 0-4), ~7 минут
+        .\demo.ps1 -Action start -Mode quick  - только модель и графики, ~2 минуты
+        .\demo.ps1 -Action stop     - остановить Spark и очистить временные файлы
+        .\demo.ps1 -Action clean    - удалить результаты расчётов (для показа «с нуля»)
 
     Можно запускать двойным кликом: demo-start.cmd / demo-stop.cmd.
 #>
@@ -91,7 +91,7 @@ function Invoke-Stage($script, $title, $logFile) {
         Write-Step ("ОШИБКА в {0} (код {1}), см. {2}" -f $script, $code, $logFile) 'Red'
         throw "Этап $script завершился с ошибкой"
     }
-    Write-Step ("{0} — готово за {1:N0} с" -f $title, $sw.Elapsed.TotalSeconds) 'Green'
+    Write-Step ("{0} - готово за {1:N0} с" -f $title, $sw.Elapsed.TotalSeconds) 'Green'
 }
 
 function Start-Pipeline($mode) {

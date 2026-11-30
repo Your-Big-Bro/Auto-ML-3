@@ -1,6 +1,6 @@
 ﻿"""Этап 0-1: графики по профилю данных и по разметке аномалий.
 
-Использует только artifacts/profile.json и dataset/metadata.csv —
+Использует только artifacts/profile.json и dataset/metadata.csv -
 тяжёлые данные не читаются, поэтому запуск занимает секунды.
 
 Результат: figures/fig_00_*.png + artifacts/stage0_figures.json
@@ -86,10 +86,10 @@ def fig_timeline(profile: dict, meta: list[dict]) -> str:
     ax.axvspan(start, nominal_end, color=GREEN, alpha=0.10)
     ax.axvspan(nominal_end, end, color=RED, alpha=0.05)
     ax.text(start + (nominal_end - start) * 0.05, 1.04,
-            "норма — обучение",
+            "норма - обучение",
             color=GREEN, fontsize=10, va="bottom", ha="left")
     ax.text(end - (end - nominal_end) * 0.01, 1.04,
-            "норма + аномалии — проверка",
+            "норма + аномалии - проверка",
             color=RED, fontsize=10, va="bottom", ha="right")
 
     for m in meta:
@@ -121,7 +121,7 @@ def fig_signal_ranges(profile: dict) -> str:
     apply_style()
     fig, ax = plt.subplots(figsize=(11, 5.2))
     y = range(len(names))
-    ax.barh(list(y), spans, color=PURPLE, alpha=0.85, height=0.6, label="размах (max − min)")
+    ax.barh(list(y), spans, color=PURPLE, alpha=0.85, height=0.6, label="размах (max - min)")
     ax.barh(list(y), stds, color=GREEN, alpha=0.9, height=0.28, label="ст. отклонение")
     ax.set_yticks(list(y))
     ax.set_yticklabels(names, fontsize=9)
@@ -157,7 +157,7 @@ def fig_class_balance(profile: dict) -> str:
     ax2.set_title("Аномальные секунды по категориям")
     ax2.set_xlabel("категория")
     ax2.set_ylabel("секунд")
-    fig.suptitle("CATS: 3,80 % данных — аномалии", fontsize=14, fontweight="bold")
+    fig.suptitle("CATS: 3,80 % данных - аномалии", fontsize=14, fontweight="bold")
     fig.subplots_adjust(top=0.80)
     return save(fig, "fig_00_class_balance")
 

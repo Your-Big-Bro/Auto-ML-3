@@ -7,7 +7,7 @@
 
 Почему так:
   * зависимости (matplotlib, pyarrow, Spark, JDK) лежат в `../cache`, а не в
-    системном Python — проект ничего не меняет в системе и откатывается
+    системном Python - проект ничего не меняет в системе и откатывается
     удалением одной папки;
   * пути с кириллицей ломают bat-скрипты Spark (cmd.exe путает кодировку),
     поэтому для Spark используются ASCII-алиасы (junctions) из `..\\.mo-links`.
@@ -49,14 +49,14 @@ def bootstrap() -> dict:
     if os.path.isdir(PYLIBS) and PYLIBS not in sys.path:
         sys.path.insert(0, PYLIBS)
 
-    # 2. Java — портативный JDK 17 (через ASCII-алиас)
+    # 2. Java - портативный JDK 17 (через ASCII-алиас)
     java_home = _first_dir(os.path.join(CACHE_DIR, "jdk17", "jdk-*")) or ""
     if java_home:
         java_home = _ascii(java_home, "jdk17")
         os.environ["JAVA_HOME"] = java_home
         os.environ["PATH"] = os.path.join(java_home, "bin") + os.pathsep + os.environ.get("PATH", "")
 
-    # 3. Spark — дистрибутив из cache (в нём же python-пакет pyspark)
+    # 3. Spark - дистрибутив из cache (в нём же python-пакет pyspark)
     spark_home = _first_dir(os.path.join(CACHE_DIR, "spark-*bin-hadoop3")) or ""
     if spark_home:
         spark_home = _ascii(spark_home, "spark")
@@ -68,7 +68,7 @@ def bootstrap() -> dict:
             if py4j not in sys.path:
                 sys.path.insert(0, py4j)
 
-    # 4. matplotlib — конфиг и кеш шрифтов держим в cache
+    # 4. matplotlib - конфиг и кеш шрифтов держим в cache
     os.environ.setdefault("MPLCONFIGDIR", os.path.join(CACHE_DIR, "mplconfig"))
 
     # 4a. Hadoop на Windows: без winutils.exe Spark не может писать файлы
@@ -78,7 +78,7 @@ def bootstrap() -> dict:
         os.environ["HADOOP_HOME"] = hadoop_home
         os.environ["PATH"] = os.path.join(hadoop_home, "bin") + os.pathsep + os.environ.get("PATH", "")
 
-    # 5. Временные каталоги — только ASCII (иначе Spark-скрипты ломаются)
+    # 5. Временные каталоги - только ASCII (иначе Spark-скрипты ломаются)
     tmp_dir = _ascii(os.path.join(CACHE_DIR, "tmp"), "tmp")
     os.makedirs(tmp_dir, exist_ok=True)
     os.environ["TMP"] = tmp_dir
@@ -112,7 +112,7 @@ PATHS = bootstrap()
 
 # Windows: tempfile.mkdtemp создаёт каталог с режимом 0700, после чего запись
 # внутрь него блокируется. PySpark активно использует mkdtemp для обмена
-# данными Python-воркера с JVM — создаём такие каталоги сами, с обычными правая.
+# данными Python-воркера с JVM - создаём такие каталоги сами, с обычными правая.
 _orig_mkdtemp = _tempfile.mkdtemp
 
 

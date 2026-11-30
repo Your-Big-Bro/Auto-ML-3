@@ -9,7 +9,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import _env  # noqa: E402,F401  — настраивает MPLCONFIGDIR и sys.path
+import _env  # noqa: E402,F401  - настраивает MPLCONFIGDIR и sys.path
 
 import matplotlib  # noqa: E402
 
