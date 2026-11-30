@@ -173,7 +173,7 @@ def main() -> int:
     info = doc.add_paragraph()
     info.alignment = WD_ALIGN_PARAGRAPH.CENTER
     run = info.add_run(
-        "Автор: [Фамилия Имя]\n"
+        "Автор: Мартынов Дмитрий\n"
         "Датасет: CATS — Controlled Anomalies Time Series (CC-BY-4.0)\n"
         "Режим выполнения: локально, Apache Spark 4.0.1 (local[*], 12 ядер)\n"
         "Код проекта: https://github.com/Your-Big-Bro/Auto-ML-3\n"

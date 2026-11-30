@@ -164,7 +164,7 @@ def main() -> int:
     for i, line in enumerate([
         "Итоговый проект · «Автоматизация машинного обучения-2»",
         "Датасет CATS · Apache Spark 4.0.1 · локальный запуск",
-        "Автор: [Фамилия Имя]",
+        "Автор: Мартынов Дмитрий",
     ]):
         p = tf.paragraphs[0] if i == 0 else tf.add_paragraph()
         run = p.add_run()
