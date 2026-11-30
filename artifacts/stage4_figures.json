@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-11-30 10:00:41",
+  "figures": [
+    "figures\\fig_04_score_distribution.png",
+    "figures\\fig_04_pr_curve.png",
+    "figures\\fig_04_confusion.png",
+    "figures\\fig_04_timeline.png",
+    "figures\\fig_04_segments.png"
+  ],
+  "palette_violations": []
+}

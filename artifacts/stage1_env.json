@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-11-30 09:54:35",
+  "python": {
+    "version": "3.13.15",
+    "executable": "C:\\Users\\Dimanowski\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+  },
+  "platform": "Windows-10-10.0.19045-SP0",
+  "java": {
+    "version": "17.0.21.1",
+    "home": "C:\\Users\\Dimanowski\\Documents\\deepseek-harness\\default-workspace\\.mo-links\\jdk17"
+  },
+  "spark": {
+    "version": "4.0.1",
+    "home": "C:\\Users\\Dimanowski\\Documents\\deepseek-harness\\default-workspace\\.mo-links\\spark",
+    "master": "local[*]",
+    "default_parallelism": 12,
+    "app_id": "local-1796021671178"
+  },
+  "libs": {
+    "matplotlib": "3.11.2",
+    "pyarrow": "26.0.1"
+  },
+  "check": {
+    "task": "range(1e6) -> groupBy(id % 7) -> count",
+    "groups": {
+      "2": 142857,
+      "3": 142857,
+      "4": 142857,
+      "5": 142857,
+      "0": 142858,
+      "1": 142857,
+      "6": 142857
+    },
+    "seconds": 2.5,
+    "total_seconds_including_startup": 19.8
+  },
+  "status": "ok"
+}

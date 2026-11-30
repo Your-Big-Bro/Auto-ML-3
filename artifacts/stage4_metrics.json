@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-11-30 10:00:34",
+  "train": {
+    "rows": 1000001,
+    "until": "2023-01-12 13:46:41",
+    "anomalies": 0
+  },
+  "test": {
+    "rows": 3999999,
+    "anomalies": 190100,
+    "anomaly_share_pct": 4.7525
+  },
+  "detector_a": {
+    "name": "RMS z-score по 17 каналам",
+    "threshold": 10.1602,
+    "threshold_rule": "99,9-й перцентиль распределения на норме",
+    "tp": 30460,
+    "fp": 8932,
+    "fn": 159640,
+    "tn": 3800967,
+    "precision": 0.7733,
+    "recall": 0.1602,
+    "f1": 0.2655,
+    "pr_auc": 0.2869,
+    "baseline_pr_auc_random": 0.0475
+  },
+  "best_f1": {
+    "tp": 61096,
+    "fp": 79645,
+    "fn": 129004,
+    "tn": 3730254,
+    "precision": 0.4341,
+    "recall": 0.3214,
+    "f1": 0.3693,
+    "threshold": 4.6171
+  },
+  "segments": {
+    "segments": 200,
+    "caught": 75,
+    "recall_segment": 0.375,
+    "delay_median_s": 178,
+    "delay_max_s": 4729
+  },
+  "segments_at_best_f1": {
+    "segments": 200,
+    "caught": 200,
+    "recall_segment": 1.0,
+    "delay_median_s": 41,
+    "delay_max_s": 299
+  },
+  "isolation_forest": {
+    "model": "IsolationForest",
+    "skipped": "No module named 'pyspark.ml.outlier'"
+  },
+  "timings": {
+    "threshold_seconds": 1.42,
+    "collect_seconds": 106.5,
+    "total_seconds": 138.22
+  },
+  "artifacts": {
+    "scores": "artifacts/scores.npz"
+  }
+}

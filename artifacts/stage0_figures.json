@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-11-30 09:54:15",
+  "figures": [
+    "figures\\fig_00_categories.png",
+    "figures\\fig_00_timeline.png",
+    "figures\\fig_00_signal_ranges.png",
+    "figures\\fig_00_class_balance.png"
+  ],
+  "segments": 200,
+  "colors_used": [
+    "#2E7D32",
+    "#6A1B9A",
+    "#C62828",
+    "#AD1457",
+    "#4E342E",
+    "#616161"
+  ],
+  "palette_violations": []
+}

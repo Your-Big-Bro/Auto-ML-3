@@ -1,0 +1,28 @@
+# Данные и артефакты — не коммитим (датасет 1,4 ГБ, лимит GitHub 100 МБ на файл)
+dataset/
+lake/
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Временное окружение и кеши
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Результаты Spark
+*.parquet/
+part-*.csv
+_success
+.crc
+
+# Служебное
+.vscode/
+.idea/
+*.log
+
+# Промежуточные оценки модели (восстанавливаются скриптом 40_model.py)
+artifacts/scores.npz
