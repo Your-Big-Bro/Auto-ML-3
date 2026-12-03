@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Дашборд проекта: автоматизация МО</title>
+<style>
+  :root { --green:#2E7D32; --purple:#6A1B9A; --red:#C62828; --magenta:#AD1457; --brown:#4E342E; --gray:#616161; }
+  body { margin:0; padding:28px 36px; font-family:"Segoe UI", Arial, sans-serif; color:#212121; background:#FFFFFF; }
+  h1 { font-size:26px; color:var(--green); margin:0 0 4px; }
+  .sub { color:var(--gray); margin-bottom:22px; font-size:13px; }
+  .cards { display:grid; grid-template-columns:repeat(6, 1fr); gap:14px; margin-bottom:26px; }
+  .card { border:1.5px solid var(--green); border-radius:10px; padding:14px 10px; text-align:center; background:#FAFAFA; }
+  .value { font-size:26px; font-weight:700; }
+  .label { font-size:11px; color:var(--gray); margin-top:6px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  td { padding:7px 10px; border-bottom:1px solid #E0E0E0; }
+  td:last-child { text-align:right; font-weight:600; }
+  img { width:100%; border:1px solid #E0E0E0; border-radius:8px; }
+  h2 { font-size:16px; color:var(--purple); margin:0 0 10px; }
+  .foot { margin-top:26px; color:var(--gray); font-size:12px; }
+</style>
+</head>
+<body>
+  <h1>Дашборд проекта: обнаружение аномалий в телеметрии CATS</h1>
+  <div class="sub">Автоматизация МО · Spark 4.0.1 · сформировано 03.12.2026 19:05</div>
+
+  <div class="cards"><div class="card" style="border-color:#2E7D32"><div class="value" style="color:#2E7D32">5 000 000</div><div class="label">строк в датасете</div></div><div class="card" style="border-color:#C62828"><div class="value" style="color:#C62828">3,802 %</div><div class="label">доля аномальных секунд</div></div><div class="card" style="border-color:#6A1B9A"><div class="value" style="color:#6A1B9A">2,82×</div><div class="label">сжатие CSV → Parquet</div></div><div class="card" style="border-color:#AD1457"><div class="value" style="color:#AD1457">0,2869</div><div class="label">PR-AUC на тесте</div></div><div class="card" style="border-color:#2E7D32"><div class="value" style="color:#2E7D32">200/200</div><div class="label">сегментов обнаружено</div></div><div class="card" style="border-color:#4E342E"><div class="value" style="color:#4E342E">41 с</div><div class="label">медианная задержка</div></div></div>
+
+  <div class="grid">
+    <div>
+      <h2>Ключевые показатели</h2>
+      <table><tr><td>Строк в датасете</td><td>5,000,000</td></tr><tr><td>Колонок</td><td>20</td></tr><tr><td>Пропусков</td><td>0</td></tr><tr><td>Аномальных секунд</td><td>190,100 (3.802 %)</td></tr><tr><td>CSV</td><td>1397.4 МиБ</td></tr><tr><td>Parquet по датам</td><td>496.1 МиБ, 58 партиций</td></tr><tr><td>PR-AUC</td><td>0.2869 (случайный 0.0475)</td></tr><tr><td>Precision / Recall</td><td>0.7733 / 0.1602</td></tr><tr><td>Лучший F1</td><td>0.3693</td></tr><tr><td>Сегментов обнаружено</td><td>200 из 200</td></tr><tr><td>Медианная задержка</td><td>41 с</td></tr></table>
+      <h2 style="margin-top:22px">Сравнение детекторов</h2>
+      <table>
+        <tr><td>Детектор</td><td>PR-AUC / F1</td></tr>
+        <tr><td>max |z| (наш)</td><td>0.2709</td><td>0.3407</td></tr><tr><td>IsolationForest</td><td>0.1202</td><td>0.1945</td></tr><tr><td>LOF</td><td>0.342</td><td>0.4142</td></tr>
+      </table>
+    </div>
+    <div>
+      <h2>Сжатие и хранение</h2>
+      <img src="../figures/fig_02_sizes.png" alt="сжатие">
+      <h2 style="margin-top:18px">PR-кривая</h2>
+      <img src="../figures/fig_04_pr_curve.png" alt="PR-кривая">
+    </div>
+  </div>
+
+  <div class="grid" style="margin-top:22px">
+    <div>
+      <h2>Дисбаланс классов</h2>
+      <img src="../figures/fig_00_class_balance.png" alt="дисбаланс">
+    </div>
+    <div>
+      <h2>Сегментная полнота</h2>
+      <img src="../figures/fig_04_segments.png" alt="сегменты">
+    </div>
+  </div>
+
+  <div class="foot">Данные: artifacts/*.json · графики: figures/*.png · проект «Автоматизация МО»</div>
+</body>
+</html>

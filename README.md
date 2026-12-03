@@ -276,7 +276,7 @@ score(t) = max( |z_c(t)| , |roll_std_c(t) - μ_c| / σ_c )
 | `report/` | 2 | 0,7 МБ | отчёт DOCX и презентация PPTX |
 | `datasphere/`, `infra/`, `_check/` | 8 | - | ноутбук, скрипты настройки, проверочный объект |
 
-**Итого: 168 объектов, 2,64 ГБ** (точное число версий и состав - в artifacts/cloud_snapshot.json). Ссылка: `https://storage.yandexcloud.net/automation-mo-martynov` (бакет приватный, доступ по ключу).
+**Итого: 168 объектов, 2,64 ГБ** (точное число версий и состав - в artifacts/cloud_snapshot.json). Бакет переведён в публичный режим чтения: `https://storage.yandexcloud.net/automation-mo-martynov/`
 
 ### 12.3 Расчёт в DataSphere
 
@@ -329,6 +329,7 @@ score(t) = max( |z_c(t)| , |roll_std_c(t) - μ_c| / σ_c )
 │   └── 51_make_slides.py    ← этап 5 (PPTX)
 ├── lake\                    ← bronze / silver (Parquet, в git не коммитится)
 ├── artifacts\               ← JSON с метриками, scores.npz
-└── figures\                 ← 14 графиков
+├── dashboard\               ← HTML-дашборд проекта
+└── figures\                 ← 16 графиков, включая дашборд и структуру каталога
 ```
 
