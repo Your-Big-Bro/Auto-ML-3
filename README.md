@@ -277,7 +277,7 @@ score(t) = max( |z_c(t)| , |roll_std_c(t) - μ_c| / σ_c )
 | `report/` | 2 | 0,7 МБ | отчёт DOCX и презентация PPTX |
 | `datasphere/`, `infra/`, `_check/` | 8 | - | ноутбук, скрипты настройки, проверочный объект |
 
-**Итого: 167 объектов, 2,64 ГБ, 174 версии** (снимок от 2026-12-03). Ссылка: `https://storage.yandexcloud.net/automation-mo-martynov` (бакет приватный, доступ по ключу).
+**Итого: 168 объектов, 2,64 ГБ** (точное число версий и состав - в artifacts/cloud_snapshot.json). Ссылка: `https://storage.yandexcloud.net/automation-mo-martynov` (бакет приватный, доступ по ключу).
 
 ### 12.3 Расчёт в DataSphere
 

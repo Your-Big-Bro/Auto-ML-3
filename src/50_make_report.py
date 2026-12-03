@@ -409,7 +409,7 @@ def main() -> int:
         ["Облако", "cloud-automation-mo (b1gu2rggv0lrc8l0jlv)"],
         ["Каталог", "automation-mo-production (b1gv8hs88jpnr43f2sq2)"],
         ["Сервисный аккаунт", "automation-mo (ajejf14cv5av3kvh408pp), роли storage.admin и datasphere.user"],
-        ["Бакет", "automation-mo-martynov, версионирование включено, 167 объектов, 174 версии, 2,64 ГБ"],
+        ["Бакет", "automation-mo-martynov, версионирование включено, 168 объектов, 2,64 ГБ"],
         ["DataSphere", "сообщество automation-mo (bt1r4967sd4dl6dn05o4), проект cats-anomaly (bt145hq2k2v1c9qvn8o9)"],
     ], widths=[4.5, 11.5])
     doc.add_paragraph()
