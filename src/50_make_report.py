@@ -409,12 +409,14 @@ def main() -> int:
         ["Облако", "cloud-automation-mo (b1gu2rggv0lrc8l0jlv)"],
         ["Каталог", "automation-mo-production (b1gv8hs88jpnr43f2sq2)"],
         ["Сервисный аккаунт", "automation-mo (ajejf14cv5av3kvh408pp), роли storage.admin и datasphere.user"],
-        ["Бакет", "automation-mo-martynov, версионирование включено, 166 объектов, 2,64 ГБ"],
+        ["Бакет", "automation-mo-martynov, версионирование включено, 167 объектов, 174 версии, 2,64 ГБ"],
         ["DataSphere", "сообщество automation-mo (bt1r4967sd4dl6dn05o4), проект cats-anomaly (bt145hq2k2v1c9qvn8o9)"],
     ], widths=[4.5, 11.5])
     doc.add_paragraph()
     para(doc, "Состав бакета: Parquet-слой silver (59 партиций, 1706 МБ), bronze (72 партиции, "
-              "977 МБ), артефакты метрик, графики, отчёт и презентация, ноутбук DataSphere.")
+              "977 МБ), артефакты метрик, графики, отчёт и презентация, ноутбук DataSphere. "
+              "Снимок состояния сохранён в artifacts/cloud_snapshot.json и обновляется скриптом "
+              "infra/cloud_snapshot.py.")
     para(doc, "В проекте DataSphere выполнен ноутбук, читающий Parquet напрямую из бакета через "
               "boto3. Базовая линия построена по нормальным суткам, оценка - по дням с аномалиями:")
     table(doc, ["Показатель", "Значение"], [
